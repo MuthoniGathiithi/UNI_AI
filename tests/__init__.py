@@ -1,5 +1,5 @@
 """
-I-TUTOR Test Suite.
+UNI_AI Test Suite.
 
-Unit tests for the I-TUTOR application using pytest.
+Unit tests for the UNI_AI application using pytest.
 """

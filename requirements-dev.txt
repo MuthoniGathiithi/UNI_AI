@@ -1,0 +1,8 @@
+-r requirements.txt
+
+# Reading exam PDFs (scripts/extract_pdf_questions.py)
+PyMuPDF>=1.24
+
+# Tests and code style
+pytest>=8.0
+ruff>=0.8
